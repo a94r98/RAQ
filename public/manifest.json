@@ -1,0 +1,24 @@
+﻿{
+  name: رِقّة • مساعدتك الشخصية,
+  short_name: رِقّة,
+  description: رِقّة - المساعدة الشخصية الذكية ونظام الحياة الشخصي المتكامل,
+  start_url: /,
+  display: standalone,
+  background_color: #09090b,
+  theme_color: #f59e0b,
+  orientation: portrait,
+  icons: [
+    {
+      src: /icon.jpg,
+      sizes: 192x192,
+      type: image/jpeg,
+      purpose: any maskable
+    },
+    {
+      src: /icon.jpg,
+      sizes: 512x512,
+      type: image/jpeg,
+      purpose: any maskable
+    }
+  ]
+}

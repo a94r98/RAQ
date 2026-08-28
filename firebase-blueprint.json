@@ -1,0 +1,31 @@
+{
+  "entities": {
+    "users": {
+      "title": "User",
+      "description": "User profile and personal settings",
+      "fields": {
+        "userId": { "type": "string", "description": "Unique identifier for the user" },
+        "email": { "type": "string", "description": "User email address" },
+        "displayName": { "type": "string", "description": "User display name" },
+        "updatedAt": { "type": "string", "description": "Last updated ISO timestamp" }
+      }
+    },
+    "users/{userId}/state": {
+      "title": "AppState",
+      "description": "Complete persistent state for Riqqa user (memory, domains, fields, records, goals, UI schema)",
+      "fields": {
+        "messages": { "type": "array", "description": "Chat history" },
+        "memory": { "type": "array", "description": "Long-term memory items" },
+        "understanding": { "type": "object", "description": "Extracted personality and life profile" },
+        "domains": { "type": "array", "description": "Dynamic life domains" },
+        "fields": { "type": "array", "description": "Custom data schema fields" },
+        "records": { "type": "array", "description": "Data records" },
+        "goals": { "type": "array", "description": "Active and long term goals" },
+        "uiSchema": { "type": "object", "description": "Interface layout and styling preferences" },
+        "uiVersions": { "type": "array", "description": "Saved design snapshots" },
+        "auditLogs": { "type": "array", "description": "Security and action audit trails" },
+        "updatedAt": { "type": "string", "description": "Last modified timestamp" }
+      }
+    }
+  }
+}

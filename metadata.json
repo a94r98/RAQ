@@ -1,0 +1,6 @@
+{
+  "name": "رِقّة",
+  "description": "مساعدة شخصية ذكية ونظام حياة شخصي متكامل (Personal AI Companion & Dynamic Life OS)",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
